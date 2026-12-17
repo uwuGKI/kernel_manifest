@@ -51,4 +51,7 @@
   <project path="vendor/qcom/opensource/wlan/qca-wifi-host-cmn" name="vendor_qcom_opensource_wlan_qca-wifi-host-cmn" remote="uwugki" revision="android13-5.15" />
   <project path="vendor/qcom/opensource/wlan/qcacld-3.0" name="vendor_qcom_opensource_wlan_qcacld-3.0" remote="uwugki" revision="android13-5.15" />
   <project path="vendor/qcom/proprietary/kernel-devicetree" name="vendor_qcom_proprietary_kernel-devicetree" remote="uwugki" revision="android13-5.15" />
+
+  <!-- uwuGKI OnePlus SDM845 device build configs -->
+  <project path="device/oneplus/sdm845" name="device_oneplus_sdm845" remote="uwugki" revision="android13-5.15" />
 </manifest>
