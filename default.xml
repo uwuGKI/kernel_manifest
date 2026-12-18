@@ -46,6 +46,7 @@
   <project path="vendor/qcom/opensource/graphics-kernel" name="vendor_qcom_opensource_graphics-kernel" remote="uwugki" revision="android13-5.15" />
   <project path="vendor/qcom/opensource/graphics-kernel-legacy" name="vendor_qcom_opensource_graphics-kernel-legacy" remote="uwugki" revision="android13-5.15" />
   <project path="vendor/qcom/opensource/securemsm-kernel" name="vendor_qcom_opensource_securemsm-kernel" remote="uwugki" revision="android13-5.15" />
+  <project path="vendor/qcom/opensource/video-drivers-legacy" name="vendor_qcom_opensource_video-drivers-legacy" remote="uwugki" revision="android13-5.15" />
   <project path="vendor/qcom/opensource/wlan/fw-api" name="vendor_qcom_opensource_wlan_fw-api" remote="uwugki" revision="android13-5.15" />
   <project path="vendor/qcom/opensource/wlan/platform" name="vendor_qcom_opensource_wlan_platform" remote="uwugki" revision="android13-5.15" />
   <project path="vendor/qcom/opensource/wlan/qca-wifi-host-cmn" name="vendor_qcom_opensource_wlan_qca-wifi-host-cmn" remote="uwugki" revision="android13-5.15" />
